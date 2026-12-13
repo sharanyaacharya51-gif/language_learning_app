@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoLearn | Language Learning App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1>🌍 LingoLearn</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#lessons">Lessons</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#dashboard">Progress</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <h2>Learn a New Language Every Day!</h2>
+        <p>Explore words, practice pronunciation and improve your skills.</p>
+
+        <label for="languageSelect">Choose your language:</label>
+        <select id="languageSelect">
+            <option value="Spanish">Spanish</option>
+            <option value="French">French</option>
+            <option value="German">German</option>
+            <option value="Japanese">Japanese</option>
+        </select>
+    </section>
+
+    <!-- Vocabulary -->
+    <section id="lessons">
+        <h2>📚 Daily Vocabulary</h2>
+
+        <div class="flashcard">
+            <span class="card-label">WORD OF THE DAY</span>
+            <h3 id="word">Hola</h3>
+            <p id="translation">Hello</p>
+            <p id="pronunciation">Pronunciation: OH-lah</p>
+
+            <div class="button-group">
+                <button id="listenBtn">🔊 Listen</button>
+                <button id="nextWord">Next Word ➜</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <h2>✨ Explore Learning Categories</h2>
+
+        <div class="category-container">
+            <div class="category">
+                <div class="category-icon">📖</div>
+                <h3>Vocabulary</h3>
+                <p>Learn useful everyday words.</p>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">✍️</div>
+                <h3>Grammar</h3>
+                <p>Understand basic grammar.</p>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🗣️</div>
+                <h3>Speaking</h3>
+                <p>Improve your pronunciation.</p>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🎧</div>
+                <h3>Listening</h3>
+                <p>Practice listening skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz">
+        <div class="quiz-card">
+            <h2>🧠 Test Your Knowledge</h2>
+            <p id="quizNumber">Question 1</p>
+            <h3 id="question">What does Hola mean?</h3>
+
+            <div id="options" class="options"></div>
+
+            <p id="quizFeedback" aria-live="polite"></p>
+
+            <button id="restartQuiz" style="display:none;">
+                🔄 Restart Quiz
+            </button>
+        </div>
+    </section>
+
+    <!-- Learning Dashboard -->
+    <section id="dashboard">
+        <h2>🌟 Your Learning Dashboard</h2>
+        <p class="dashboard-subtitle">
+            Keep learning and achieve your goals!
+        </p>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card streak-card">
+                <div class="dashboard-icon">🔥</div>
+                <h3>Daily Streak</h3>
+                <h2><span id="dailyStreak">0</span> Days</h2>
+                <p>Keep your learning streak alive!</p>
+            </div>
+
+            <div class="dashboard-card goal-card">
+                <div class="dashboard-icon">🎯</div>
+                <h3>Daily Goal</h3>
+                <h2><span id="dailyGoalCount">0</span>/5 Words</h2>
+
+                <div class="goal-progress">
+                    <div id="dailyGoalBar"></div>
+                </div>
+
+                <p id="goalMessage">Learn 5 words every day!</p>
+            </div>
+
+            <div class="dashboard-card words-card">
+                <div class="dashboard-icon">📚</div>
+                <h3>Total Words</h3>
+                <h2 id="dashboardWords">0</h2>
+                <p>Words practised so far</p>
+            </div>
+
+            <div class="dashboard-card score-card">
+                <div class="dashboard-icon">⭐</div>
+                <h3>Quiz Score</h3>
+                <h2 id="dashboardScore">0</h2>
+                <p>Correct answers</p>
+            </div>
+
+        </div>
+
+        <!-- Overall Progress -->
+        <div class="progress-box">
+            <h3>📈 Overall Learning Progress</h3>
+            <p id="overallProgressText">0% completed</p>
+
+            <div class="progress-bar">
+                <div class="progress" id="progressBar"></div>
+            </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="achievement-box">
+            <h2>🏆 Your Achievements</h2>
+            <p>Unlock badges as you learn more words!</p>
+            <div id="badgeList" class="badge-list"></div>
+        </div>
+
+        <button id="resetProgress" class="reset-button">
+            Reset My Progress
+        </button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🌍 LingoLearn</h3>
+        <p>Learn a language. Explore the world.</p>
+        <p>Created with ❤️ using HTML, CSS and JavaScript</p>
+        <p>© 2026 LingoLearn. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
